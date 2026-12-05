@@ -26,7 +26,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 19,Senior Judge,William H. Steele,Mobile,1951,2003–2017,2010–2017,2017–present,G.W. Bush
 11,Chief Judge,Sharon L. Gleason,Anchorage,1957,2012–present,2022–present,—,Obama
 13,District Judge,Aaron C. Peterson,Anchorage,1981,2026–present,—,—,Trump
-14,District Judge,vacant,—,—,—,—,—,—
+14,District Judge,Kyle Reardon,Anchorage,1971,beg. 2026,—,—,Trump
 5,Senior Judge,H. Russel Holland,Anchorage,1936,1984–2001,1989–1995,2001–present,Reagan
 7,Senior Judge,James K. Singleton,inactive,1939,1990–2005,1995–2002,2005–present,G.H.W. Bush
 8,Senior Judge,John W. Sedwick,Anchorage,1946,1992–2011,2002–2009,2011–present,G.H.W. Bush
@@ -246,7 +246,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 46,District Judge,Kyle Dudek,Ft. Myers,1985,2025–present,—,—,Trump
 47,District Judge,Anne-Leigh Gaylord Moe,Orlando,1979,2025–present,—,—,Trump
 48,District Judge,Jordan Pratt,Jacksonville,1987,2025–present,—,—,Trump
-49,District Judge,vacant,—,—,—,—,—,—
+49,District Judge,Robert E. Long,Tampa,1982,beg. 2026,—,—,Trump
 15,Senior Judge,Elizabeth A. Kovachevich,Tampa,1936,1982–2018,1996–2002,2018–present,Reagan
 17,Senior Judge,Patricia C. Fawsett,Orlando,1943,1986–2008,2003–2008,2008–present,Reagan
 19,Senior Judge,Harvey E. Schlesinger,Jacksonville,1940,1991–2006,—,2006–present,G.H.W. Bush
@@ -439,7 +439,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 19,District Judge,Claria Boom[Note 2],London,1969,2018–present,—,—,Trump
 20,District Judge,Robert E. Wier,Lexington,1967,2018–present,—,—,Trump
 21,District Judge,Chad Meredith,Lexington,1981,2025–present,—,—,Trump
-22,District Judge,vacant,—,—,—,—,—,—
+22,District Judge,Daniel Ballou,Lexington,1965,beg. 2026,—,—,Trump
 8,Senior Judge,William Bertelsman,inactive,1936,1979–2001,1991–1998,2001–present,Carter
 12,Senior Judge,Joseph Martin Hood,inactive,1942,1990–2007,2005–2007,2007–present,G.H.W. Bush
 15,Senior Judge,Danny C. Reeves,Lexington,1957,2001–2025,2019–2025,2025–present,G.W. Bush
@@ -461,7 +461,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 60,District Judge,Brandon Scott Long,New Orleans,1976,2023–present,—,—,Biden
 61,District Judge,William J. Crain,New Orleans,1961,2025–present,—,—,Trump
 62,District Judge,Anna St. John,New Orleans,1979,2026–present,—,—,Trump
-63,District Judge,vacant,—,—,—,—,—,—
+63,District Judge,Peter M. Mansfield,New Orleans,1977,beg. 2026,—,—,Trump
 43,Senior Judge,Sarah S. Vance,New Orleans,1950,1994–2024,2008–2015,2024–present,Clinton
 46,Senior Judge,Eldon E. Fallon,New Orleans,1939,1995–2024,—,2024–present,Clinton
 47,Senior Judge,Mary Ann Vial Lemmon,New Orleans,1941,1996–2011,—,2011–present,Clinton
@@ -614,6 +614,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 39,District Judge,Roseann A. Ketchmark,Kansas City,1963,2015–present,—,—,Obama
 40,District Judge,Josh Divine[Note 1],None[Note 2],1990,2025–present,—,—,Trump
 41,District Judge,Megan Benton,Springfield,1985,2026–present,—,—,Trump
+42,District Judge,Jesus Osete,Kansas City,1991,beg. 2027,—,—,Trump
 21,Senior Judge,Howard F. Sachs,inactive,1925,1979–1992,1990–1992,1992–present,Carter
 27,Senior Judge,Dean Whipple,inactive,1938,1987–2007,2000–2007,2007–present,Reagan
 28,Senior Judge,Fernando J. Gaitan Jr.,Kansas City,1948,1991–2014,2007–2014,2014–present,G.H.W. Bush
@@ -1017,7 +1018,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 39,District Judge,James Wesley Hendrix,Lubbock,1977,2019–present,—,—,Trump
 40,District Judge,Ada Brown,Dallas,1974,2019–present,—,—,Trump
 41,District Judge,Kasdin Mitchell,Dallas,1985,2026–present,—,—,Trump
-42,District Judge,Courtney Coker,Dallas,1976,beg. 2026,—,—,Trump
+42,District Judge,Courtney Coker,Dallas,1976,2026–present,—,—,Trump
 43,District Judge,vacant,—,—,—,—,—,—
 21,Senior Judge,A. Joe Fish,Dallas,1942,1983–2007,2002–2007,2007–present,Reagan
 22,Senior Judge,Robert B. Maloney,inactive,1933,1985–2000,—,2000–present,Reagan
