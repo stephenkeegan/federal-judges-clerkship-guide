@@ -749,7 +749,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 154,District Judge,Jennifer L. Rochon,Manhattan,1970,2022–present,—,—,Biden
 155,District Judge,Jennifer H. Rearden,Manhattan,1970,2022–present,—,—,Biden
 156,District Judge,Arun Subramanian,Manhattan,1979,2023–present,—,—,Biden
-157,District Judge,Jessica G. L. Clarke,Manhattan,1983,2023–present,—,—,Biden
+157,District Judge,Jessica G. L. Clarke,White Plains,1983,2023–present,—,—,Biden
 158,District Judge,Dale Ho,Manhattan,1977,2023–present,—,—,Biden
 159,District Judge,Margaret Garnett,Manhattan,1971,2024–present,—,—,Biden
 160,District Judge,Jeannette Vargas,Manhattan,1973,2024–present,—,—,Biden
@@ -949,8 +949,8 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 24,District Judge,Gina R. Méndez-Miró,San Juan,1974,2023–present,—,—,Biden
 15,Senior Judge,Jay A. García-Gregory,San Juan,1944,2000–2018,—,2018–present,Clinton
 18,Senior Judge,Francisco Besosa,San Juan,1949,2006–2022,—,2022–present,G.W. Bush
-23,Chief Judge,John J. McConnell Jr.,Providence,1958,2011–present,2019–present,—,Obama
-24,District Judge,Mary S. McElroy,Providence,1965,2019–present,—,—,Trump
+24,Chief Judge,Mary S. McElroy,Providence,1965,2019–present,2026–present,—,Trump
+23,District Judge,John J. McConnell Jr.,Providence,1958,2011–present,2019–2026,—,Obama
 25,District Judge,Melissa R. DuBose,Providence,1968,2025–present,—,—,Biden
 21,Senior Judge,Mary M. Lisi,inactive,1950,1994–2015,2006–2013,2015–present,Clinton
 43,Chief Judge,Sherri Lydon,Columbia,1962,2019–present,2026–present,—,Trump

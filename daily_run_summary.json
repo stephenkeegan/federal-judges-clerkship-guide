@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-06T16:13:29.391968",
+  "started": "2026-12-08T19:24:05.263770",
   "steps": {
     "scrape_circuit": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "enrich": {
       "ok": true,
-      "out": "  Rate limited (429), waiting 15s...\nEnriched 189/206 judges with Wikipedia data\nenriched"
+      "out": "  Rate limited (429), waiting 3s...\nEnriched 190/206 judges with Wikipedia data\nenriched"
     },
     "map": {
       "ok": true,
-      "out": "OSCAR data source: live OSCAR + static CSV\nPipeline timestamp: 2026-12-06 18:40:58\nMap saved to oscar_clerkship_map.html"
+      "out": "OSCAR data source: live OSCAR + static CSV\nPipeline timestamp: 2026-12-08 21:49:07\nMap saved to oscar_clerkship_map.html"
     },
     "site_data": {
       "ok": true,
@@ -33,16 +33,18 @@
   "oscar": {
     "error": null,
     "recent_week_ids": [
+      "841",
       "840",
       "838",
       "837",
       "836",
-      "835",
-      "834"
+      "835"
     ],
-    "new_weeks_detected": [],
-    "new_week_count": 0
+    "new_weeks_detected": [
+      "841"
+    ],
+    "new_week_count": 1
   },
-  "finished": "2026-12-06T18:41:07.053473",
+  "finished": "2026-12-08T21:49:14.622045",
   "ok": true
 }
