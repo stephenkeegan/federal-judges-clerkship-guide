@@ -585,10 +585,10 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 20,District Judge,Carlton W. Reeves,Jackson,1964,2010–present,—,—,Obama
 21,District Judge,Kristi Haskins Johnson,Jackson,1980,2020–present,—,—,Trump
 22,District Judge,Taylor B. McNeel,Gulfport,1983,2020–present,—,—,Trump
-11,Senior Judge,Tom Stewart Lee,Jackson,1941,1984–2006,1996–2003,2006–present,Reagan
+11,Senior Judge,Tom Stewart Lee,inactive,1941,1984–2006,1996–2003,2006–present,Reagan
 15,Senior Judge,David C. Bramlette,Natchez,1939,1991–2006,—,2006–present,G.H.W. Bush
 16,Senior Judge,Louis Guirola Jr.,Gulfport,1951,2004–2018,2010–2017,2018–present,G.W. Bush
-17,Senior Judge,Keith Starrett,Hattiesburg,1951,2004–2019,—,2019–present,G.W. Bush
+17,Senior Judge,Keith Starrett,inactive,1951,2004–2019,—,2019–present,G.W. Bush
 41,Chief Judge,Stephen R. Clark,St. Louis,1966,2019–present,2022–present,—,Trump
 35,District Judge,Henry Autrey,St. Louis,1952,2002–present,—,—,G.W. Bush
 39,District Judge,Brian C. Wimes[Note 1],none[Note 2],1966,2012–present,—,—,Obama
@@ -619,7 +619,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 27,Senior Judge,Dean Whipple,inactive,1938,1987–2007,2000–2007,2007–present,Reagan
 28,Senior Judge,Fernando J. Gaitan Jr.,Kansas City,1948,1991–2014,2007–2014,2014–present,G.H.W. Bush
 29,Senior Judge,Ortrie D. Smith,inactive,1946,1995–2011,—,2011–present,Clinton
-30,Senior Judge,Gary A. Fenner,Kansas City,1947,1996–2015,—,2015–present,Clinton
+30,Senior Judge,Gary A. Fenner,inactive,1947,1996–2015,—,2015–present,Clinton
 31,Senior Judge,Nanette Kay Laughrey[Note 1],inactive,1946,1996–2011,—,2011–present,Clinton
 32,Senior Judge,Rodney W. Sippel[Note 1],None[Note 3],1956,1997–2023,—,2023–present,Clinton
 37,Senior Judge,M. Douglas Harpool,Springfield,1956,2014–2026,—,2026–present,Obama
@@ -868,7 +868,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 15,Senior Judge,Wayne Alley,inactive,1932,1985–1999,—,1999–present,Reagan
 17,Senior Judge,Robin J. Cauthron,inactive,1950,1991–2015,2001–2008,2015–present,G.H.W. Bush
 20,Senior Judge,Vicki Miles-LaGrange,inactive,1953,1994–2018,2008–2015,2018–present,Clinton
-22,Senior Judge,Stephen P. Friot,Oklahoma City,1947,2001–2014,—,2014–present,G.W. Bush
+22,Senior Judge,Stephen P. Friot,inactive,1947,2001–2014,—,2014–present,G.W. Bush
 23,Senior Judge,Joe L. Heaton,Oklahoma City,1951,2001–2019,2015–2019,2019–present,G.W. Bush
 29,Chief Judge,Michael J. McShane,Eugene,1961,2013–present,2024–present,—,Obama
 28,District Judge,Michael H. Simon,Portland,1956,2011–present,—,—,Obama
