@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-12T00:17:49.706246",
+  "started": "2026-12-12T22:58:34.841615",
   "steps": {
     "scrape_circuit": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "map": {
       "ok": true,
-      "out": "OSCAR data source: live OSCAR + static CSV\nPipeline timestamp: 2026-12-12 02:44:10\nMap saved to oscar_clerkship_map.html"
+      "out": "OSCAR data source: live OSCAR + static CSV\nPipeline timestamp: 2026-12-13 01:25:19\nMap saved to oscar_clerkship_map.html"
     },
     "site_data": {
       "ok": true,
@@ -43,6 +43,6 @@
     "new_weeks_detected": [],
     "new_week_count": 0
   },
-  "finished": "2026-12-12T02:44:16.533186",
+  "finished": "2026-12-13T01:25:26.470970",
   "ok": true
 }
