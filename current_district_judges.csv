@@ -26,7 +26,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 19,Senior Judge,William H. Steele,Mobile,1951,2003–2017,2010–2017,2017–present,G.W. Bush
 11,Chief Judge,Sharon L. Gleason,Anchorage,1957,2012–present,2022–present,—,Obama
 13,District Judge,Aaron C. Peterson,Anchorage,1981,2026–present,—,—,Trump
-14,District Judge,Kyle Reardon,Anchorage,1971,beg. 2026,—,—,Trump
+14,District Judge,Kyle Reardon,Anchorage,1971,2026–present,—,—,Trump
 5,Senior Judge,H. Russel Holland,Anchorage,1936,1984–2001,1989–1995,2001–present,Reagan
 7,Senior Judge,James K. Singleton,inactive,1939,1990–2005,1995–2002,2005–present,G.H.W. Bush
 8,Senior Judge,John W. Sedwick,Anchorage,1946,1992–2011,2002–2009,2011–present,G.H.W. Bush
@@ -246,7 +246,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 46,District Judge,Kyle Dudek,Ft. Myers,1985,2025–present,—,—,Trump
 47,District Judge,Anne-Leigh Gaylord Moe,Orlando,1979,2025–present,—,—,Trump
 48,District Judge,Jordan Pratt,Jacksonville,1987,2025–present,—,—,Trump
-49,District Judge,Robert E. Long,Tampa,1982,beg. 2026,—,—,Trump
+49,District Judge,Robert E. Long,Tampa,1982,2026–present,—,—,Trump
 15,Senior Judge,Elizabeth A. Kovachevich,Tampa,1936,1982–2018,1996–2002,2018–present,Reagan
 17,Senior Judge,Patricia C. Fawsett,Orlando,1943,1986–2008,2003–2008,2008–present,Reagan
 19,Senior Judge,Harvey E. Schlesinger,Jacksonville,1940,1991–2006,—,2006–present,G.H.W. Bush
@@ -439,7 +439,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 19,District Judge,Claria Boom[Note 2],London,1969,2018–present,—,—,Trump
 20,District Judge,Robert E. Wier,Lexington,1967,2018–present,—,—,Trump
 21,District Judge,Chad Meredith,Lexington,1981,2025–present,—,—,Trump
-22,District Judge,Daniel Ballou,Lexington,1965,beg. 2026,—,—,Trump
+22,District Judge,Daniel Ballou,Lexington,1965,2026–present,—,—,Trump
 8,Senior Judge,William Bertelsman,inactive,1936,1979–2001,1991–1998,2001–present,Carter
 12,Senior Judge,Joseph Martin Hood,inactive,1942,1990–2007,2005–2007,2007–present,G.H.W. Bush
 15,Senior Judge,Danny C. Reeves,Lexington,1957,2001–2025,2019–2025,2025–present,G.W. Bush
@@ -461,7 +461,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 60,District Judge,Brandon Scott Long,New Orleans,1976,2023–present,—,—,Biden
 61,District Judge,William J. Crain,New Orleans,1961,2025–present,—,—,Trump
 62,District Judge,Anna St. John,New Orleans,1979,2026–present,—,—,Trump
-63,District Judge,Peter M. Mansfield,New Orleans,1977,beg. 2026,—,—,Trump
+63,District Judge,Peter M. Mansfield,New Orleans,1977,2026–present,—,—,Trump
 43,Senior Judge,Sarah S. Vance,New Orleans,1950,1994–2024,2008–2015,2024–present,Clinton
 46,Senior Judge,Eldon E. Fallon,New Orleans,1939,1995–2024,—,2024–present,Clinton
 47,Senior Judge,Mary Ann Vial Lemmon,New Orleans,1941,1996–2011,—,2011–present,Clinton
@@ -563,7 +563,6 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 40,District Judge,Jeffrey Bryan,Saint Paul,1976,2023–present,—,—,Biden
 41,District Judge,Laura Provinzino,Saint Paul,1975,2024–present,—,—,Biden
 42,District Judge,vacant,—,—,—,—,—,—
-20,Senior Judge,Donald Alsop,inactive,1927,1974–1992,1985–1992,1992–present,Ford[Note 1]
 24,Senior Judge,Paul A. Magnuson,Saint Paul,1937,1981–2002,1994–2001,2002–present,Reagan
 28,Senior Judge,Michael J. Davis,Minneapolis,1947,1994–2015,2008–2015,2015–present,Clinton
 29,Senior Judge,John R. Tunheim,Minneapolis,1953,1995–2023,2015–2022,2023–present,Clinton
@@ -852,7 +851,7 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 20,Chief Judge,John F. Heil III[Note 1],Tulsa,1968,2020–present,2021–present,—,Trump
 21,District Judge,Sara E. Hill,Tulsa,1977,2024–present,—,—,Biden
 22,District Judge,John D. Russell,Tulsa,1963,2024–present,—,—,Biden
-23,District Judge,Trevor Pemberton,Tulsa,1982,beg. 2026,—,—,Trump
+23,District Judge,Trevor Pemberton,Tulsa,1982,2026–present,—,—,Trump
 13,Senior Judge,Terence C. Kern,Tulsa,1944,1994–2010,1996–2003,2010–present,Clinton
 16,Senior Judge,Claire Eagan,Tulsa,1950,2001–2022,2005–2012,2022–present,G.W. Bush
 18,Senior Judge,Gregory Kent Frizzell,Tulsa,1956,2007–2025,2012–2019,2025–present,G.W. Bush
