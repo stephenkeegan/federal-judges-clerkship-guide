@@ -158,18 +158,19 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 46,Circuit Judge,James B. Loken,"Minneapolis, MN",1940,1990–present,2003–2010,—,G.H.W. Bush
 54,Circuit Judge,Lavenski Smith,"Little Rock, AR",1958,2002–present,2017–2024,—,G.W. Bush
 56,Circuit Judge,Raymond Gruender,"Saint Louis, MO",1963,2004–present,—,—,G.W. Bush
-58,Circuit Judge,Bobby Shepherd,"El Dorado, AR",1951,2006–present,—,—,G.W. Bush
 59,Circuit Judge,Jane L. Kelly,"Cedar Rapids, IA",1964,2013–present,—,—,Obama
 61,Circuit Judge,L. Steven Grasz,"Omaha, NE",1961,2018–present,—,—,Trump
 62,Circuit Judge,David Stras,"Minneapolis, MN",1974,2018–present,—,—,Trump
 63,Circuit Judge,Jonathan A. Kobes,"Sioux Falls, SD",1974,2018–present,—,—,Trump
 64,Circuit Judge,Justin D. Smith,"Jefferson City, MO",1985,2026–present,—,—,Trump
 65,Circuit Judge,Daniel M. Traynor,"Bismarck, ND",1970,2026–present,—,—,Trump
+66,Circuit Judge,J. Cody Hiland,"Little Rock, AR",1972,beg. 2026,—,—,Trump
 42,Senior Judge,Pasco Bowman II,inactive,1933,1983–2003,1998–1999,2003–present,Reagan
 43,Senior Judge,Roger Leland Wollman,inactive,1934,1985–2018,1999–2002,2018–present,Reagan
 47,Senior Judge,David R. Hansen,inactive,1938,1991–2003,2002–2003,2003–present,G.H.W. Bush
 48,Senior Judge,Morris S. Arnold,"Little Rock, AR",1941,1992–2006,—,2006–present,G.H.W. Bush
 57,Senior Judge,Duane Benton,"Kansas City, MO",1950,2004–2026,—,2026–present,G.W. Bush
+58,Senior Judge,Bobby Shepherd,"El Dorado, AR",1951,2006–2026,—,2026–present,G.W. Bush
 60,Senior Judge,Ralph R. Erickson,"Fargo, ND",1959,2017–2026,—,2026–present,Trump
 94,Chief Judge,Mary H. Murguia,"Phoenix, AZ",1960,2011–present,2021–present,—,Obama
 79,Circuit Judge,Kim McLane Wardlaw,"Pasadena, CA",1954,1998–present,—,—,Clinton
@@ -205,7 +206,6 @@ Number,Title,Judge,Duty Station,Born,Active Term,Chief Term,Senior Term,Appointe
 54,Senior Judge,Dorothy Wright Nelson,"Pasadena, CA",1928,1979–1995,—,1995–present,Carter
 55,Senior Judge,William Canby,"Phoenix, AZ",1931,1980–1996,—,1996–present,Carter
 66,Senior Judge,Diarmuid O'Scannlain,"Portland, OR",1937,1986–2016,—,2016–present,Reagan
-68,Senior Judge,Stephen S. Trott,inactive,1939,1988–2004,—,2004–present,Reagan
 69,Senior Judge,Ferdinand Fernandez,"Pasadena, CA",1937,1989–2002,—,2002–present,G.H.W. Bush
 73,Senior Judge,Michael Daly Hawkins,"Phoenix, AZ",1945,1994–2010,—,2010–present,Clinton
 74,Senior Judge,A. Wallace Tashima,"Pasadena, CA",1934,1996–2004,—,2004–present,Clinton
