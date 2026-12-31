@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-30T14:56:20.035605",
+  "started": "2026-12-31T15:09:22.921986",
   "steps": {
     "scrape_circuit": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "enrich": {
       "ok": true,
-      "out": "Fetching infoboxes for matched judges...\nEnriched 185/208 judges with Wikipedia data\nenriched"
+      "out": "Fetching infoboxes for matched judges...\nEnriched 188/208 judges with Wikipedia data\nenriched"
     },
     "map": {
       "ok": true,
-      "out": "OSCAR data source: live OSCAR + static CSV\nPipeline timestamp: 2026-12-30 17:23:10\nMap saved to oscar_clerkship_map.html"
+      "out": "OSCAR data source: live OSCAR + static CSV\nPipeline timestamp: 2026-12-31 17:29:16\nMap saved to oscar_clerkship_map.html"
     },
     "site_data": {
       "ok": true,
@@ -43,6 +43,6 @@
     "new_weeks_detected": [],
     "new_week_count": 0
   },
-  "finished": "2026-12-30T17:23:17.689193",
+  "finished": "2026-12-31T17:29:25.228815",
   "ok": true
 }
